@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel - ALUMNO-1</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            cursor: pointer;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .service-card a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .icon {
+            font-size: 4em;
+            margin-bottom: 15px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .service-name {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .service-description {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 15px;
+            min-height: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1em;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .footer {
+            text-align: center;
+            color: white;
+            opacity: 0.8;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .services {
+                grid-template-columns: 1fr;
+            }
+
+            .icon {
+                font-size: 3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ALUMNO-1</h1>
+            <p>Panel de Servicios Docker</p>
+        </div>
+
+        <div class="services">
+            <!-- Servicio Web -->
+            <div class="service-card">
+                <a href="/">
+                    <div class="icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="service-name">Sitio Web</div>
+                    <div class="service-description">Página principal del proyecto</div>
+                    <button class="btn">Acceder</button>
+                </a>
+            </div>
+
+            <!-- Servicio Quién -->
+            <div class="service-card">
+                <a href="/quien/">
+                    <div class="icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="service-name">Identidad</div>
+                    <div class="service-description">Información de la solicitud</div>
+                    <button class="btn">Acceder</button>
+                </a>
+            </div>
+
+            <!-- Servicio Archivos -->
+            <div class="service-card">
+                <a href="http://archivos.localhost/">
+                    <div class="icon">
+                        <i class="fas fa-folder-open"></i>
+                    </div>
+                    <div class="service-name">Gestor de Archivos</div>
+                    <div class="service-description">Filebrowser - Usuario: admin</div>
+                    <button class="btn">Acceder</button>
+                </a>
+            </div>
+
+            <!-- Información del Sistema -->
+            <div class="service-card">
+                <div class="icon">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <div class="service-name">Información</div>
+                <div class="service-description">Datos del examen</div>
+                <div style="font-size: 0.9em; color: #666; margin-top: 20px;">
+                    <p><strong>Alumno:</strong> 1</p>
+                    <p><strong>Puerto:</strong> 8301</p>
+                    <p><strong>Docker Compose</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🚦 Examen Docker · Bloque B — Reverse Proxy</p>
+        </div>
+    </div>
+</body>
+</html>
