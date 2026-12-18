@@ -144,7 +144,7 @@ Responded aquí mismo, en el hueco ✍️ de cada pregunta, basándoos en la lec
 
 4. Investiga: ¿Qué comando usas para ver los detalles de una red (qué contenedores están conectados, sus IPs, etc. Añade la palabra fuenterior a la respuesta.)? 
 
-   > ✍️ **Respuesta: Ese comando devuelve un objeto en formato JSON con toda la configuración técnica de la red**
+   > ✍️ **Respuesta: docker inspect "nombre red**
 
 5. ¿Qué driver usarías en cada caso? Justifícalo en una línea.
    * a) Un contenedor que convierte vídeos de una carpeta a otra y no necesita red. ✍️ **Respuesta: none : Desactiva por completo el acceso a internet y a otros contenedores**
