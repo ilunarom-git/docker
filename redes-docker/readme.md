@@ -136,7 +136,7 @@ Responded aquí mismo, en el hueco ✍️ de cada pregunta, basándoos en la lec
 
 2. Explica con tus palabras: ¿Por qué es mucho más cómodo usar una "User-defined bridge" en lugar de la red por defecto?
 
-   > ✍️ **Respuesta: porque puedes adaptar y personalizarla a tu gusto y necesidad**
+   > ✍️ **Respuesta: no necesitas saber las ip**
 
 3. Si uso el driver `host`, ¿puedo mapear puertos con `-p 8080:80`? ¿Por qué?
 
