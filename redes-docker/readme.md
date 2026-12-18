@@ -253,7 +253,7 @@ docker exec -it alpine1 sh
 
 🔮 **Predice:** ¿funcionará `ping alpine2`? ¿Y hacer ping a Internet?
 
-> ✍️ **Vuestra predicción:**
+> ✍️ **Vuestra predicción: no**
 
 ▶️ Dentro de `alpine1`:
 
@@ -317,7 +317,7 @@ docker exec -it alpine3 sh
 
 🔮 **Predice:** ¿funcionará `ping alpine4`? ¿Qué `nameserver` aparecerá ahora en `/etc/resolv.conf`?
 
-> ✍️ **Vuestra predicción:**
+> ✍️ **Vuestra predicción: si**
 
 ▶️ Dentro de `alpine3`:
 
@@ -423,7 +423,7 @@ docker network disconnect red-clase alpine1
 
 En la sección `"Containers"` del `inspect` aparecerán `alpine1`, `alpine3` y `alpine4` con sus IPs. Tras el `disconnect`, `ping alpine3` desde `alpine1` vuelve a fallar.
 
-> ✍️ **Qué ha pasado y por qué (¿por qué encuentra a `alpine3` por nombre pero no a `alpine2`?):**
+> ✍️ **Qué ha pasado y por qué (¿por qué encuentra a `alpine3` por nombre pero no a `alpine2`?): por el DNS**
 
 <details>
 <summary>🧠 <b>Explicación</b> (abridla después de escribir la vuestra)</summary>
